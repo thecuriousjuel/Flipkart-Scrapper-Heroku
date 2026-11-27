@@ -61,6 +61,7 @@ dependencies = [
     { name = "flask-cors" },
     { name = "gunicorn" },
     { name = "soupsieve" },
+    { name = "waitress" },
     { name = "werkzeug" },
 ]
 
@@ -71,6 +72,7 @@ requires-dist = [
     { name = "flask-cors", specifier = "==3.0.10" },
     { name = "gunicorn", specifier = "==20.1.0" },
     { name = "soupsieve", specifier = "==2.2.1" },
+    { name = "waitress", specifier = ">=3.0.2" },
     { name = "werkzeug", specifier = "==2.0.2" },
 ]
 
@@ -155,6 +157,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/c8/3f/e71d92e90771ac2d69986aa0e81cf0dfda6271e8483698f4847b861dd449/soupsieve-2.2.1.tar.gz", hash = "sha256:052774848f448cf19c7e959adf5566904d525f33a3f8b6ba6f6f8f26ec7de0cc", size = 102949, upload-time = "2021-03-19T04:59:32.843Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/36/69/d82d04022f02733bf9a72bc3b96332d360c0c5307096d76f6bb7489f7e57/soupsieve-2.2.1-py3-none-any.whl", hash = "sha256:c2c1c2d44f158cdbddab7824a9af8c4f83c76b1e23e049479aa432feb6c4c23b", size = 33287, upload-time = "2021-03-19T04:59:31.947Z" },
+]
+
+[[package]]
+name = "waitress"
+version = "3.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/bf/cb/04ddb054f45faa306a230769e868c28b8065ea196891f09004ebace5b184/waitress-3.0.2.tar.gz", hash = "sha256:682aaaf2af0c44ada4abfb70ded36393f0e307f4ab9456a215ce0020baefc31f", size = 179901, upload-time = "2024-11-16T20:02:35.195Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/8d/57/a27182528c90ef38d82b636a11f606b0cbb0e17588ed205435f8affe3368/waitress-3.0.2-py3-none-any.whl", hash = "sha256:c56d67fd6e87c2ee598b76abdd4e96cfad1f24cacdea5078d382b1f9d7b5ed2e", size = 56232, upload-time = "2024-11-16T20:02:33.858Z" },
 ]
 
 [[package]]

@@ -10,4 +10,5 @@ dependencies = [
     "beautifulsoup4==4.9.3",
     "soupsieve==2.2.1",
     "werkzeug==2.0.2",
+    "waitress>=3.0.2",
 ]
